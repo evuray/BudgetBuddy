@@ -5,3 +5,4 @@ __pycache__/
 practise.py
 Data/*.csv
 !Data/first.csv
+!Data/checks.csv

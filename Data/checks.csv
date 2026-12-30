@@ -1,0 +1,8 @@
+id,date,account,description,amount,currency,kind,link
+a1,2026-12-01,main,Grant,900.00,EUR,income,-
+a2,2026-12-02,main,Home,-600.00,EUR,purchase,-
+a3,2026-12-04,main,  MARKET  ,-32.90,EUR,purchase,-
+b1,2026-12-32,main,Home,-120.00,EUR,purchase,-
+b2,2026-12-04,main,Market,?,EUR,purchase,-
+b3,2026-12-05,main,Cafe,-20.00,TRY,purchase,-
+b4,2026-12-06,main,Rail,1.00,EUR,purchase,-
